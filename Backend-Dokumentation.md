@@ -1,1 +1,8 @@
-Yo alter hier Backend Doku
+Kommentare:
+
+
+
+
+Nutzer:
+-Registrierung
+-Anmeldung
