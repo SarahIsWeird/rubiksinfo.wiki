@@ -7,7 +7,7 @@ Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Ma
 ### Registrierung
 
 Pfad:  ``/register``  
-Http-Method: `POST`
+Http-Method: `POST`  
 Request data:
 ```
 { 
