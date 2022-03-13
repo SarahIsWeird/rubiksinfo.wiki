@@ -6,7 +6,8 @@ Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Ma
 
 ### Registrierung
 
-Pfad: /register  
+Pfad:  ``/register``  
+Http-Method: `POST`
 Request data:
 ```
 { 
@@ -17,6 +18,11 @@ Request data:
 ```
 
 Response data: 
+```
+{ 
+  sessionId: String,
+}
+```
 
 
 ### Anmeldung
