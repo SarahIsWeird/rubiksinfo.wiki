@@ -2,5 +2,5 @@ Kommentare:
 
 
 Nutzer:
--Registrierung
--Anmeldung
+Registrierung
+Anmeldung
