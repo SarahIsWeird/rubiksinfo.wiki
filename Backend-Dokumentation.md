@@ -20,7 +20,7 @@ Request data:
 Response data: 
 ```
 { 
-  sessionId: String,
+  userId: String,
 }
 ```
 
@@ -40,8 +40,23 @@ Request data:
 Response data: 
 ```
 { 
-  sessionId: String,
+  userId: String,
 }
 ```
 
 ## Kommentar-Management
+
+### Kommentarerstellung
+
+Pfad:  ``/comment``  
+Http-Method: `POST`  
+Request data:
+```
+{ 
+  comment: String,
+  origin: String,
+  userId: String,
+}
+```
+
+Response data: no response
