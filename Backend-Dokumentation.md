@@ -4,9 +4,11 @@ Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Ma
 
 ## Nutzer-Management
 
-
-
 ### Registrierung
+
+```
+Code
+```
 
 ### Anmeldung
 
