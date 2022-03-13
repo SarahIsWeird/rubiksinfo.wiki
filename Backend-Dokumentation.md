@@ -1,17 +1,42 @@
-Backend-Dokumentation
+# Backend-Dokumentation
 
-Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Management unterteilt. Im Nutzermanagement werden alle Anfragen bezüglich Login und Registrierung spezifiziert. Das Kommentar-Management behandelt alle Anfragen bezüglich der Kommentare.
+Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Management unterteilt.  
+
+Im Nutzermanagement werden alle Anfragen bezüglich Login und Registrierung spezifiziert. Das Kommentar-Management behandelt alle Anfragen bezüglich der Kommentare.
 
 ## Nutzer-Management
 
+### Der User-Typ
+
+```
+{ 
+  userId: String,
+  favorites: List<String>,
+  name: String,
+  password: String,
+  visits: Visits,
+}
+```
+Das "favorites"-Property enthält eine Liste mit den Pfaden der als Favoriten markierten Seiten. 
+
+### Der Visits-Typ
+
+```
+{ 
+  geschichte: Int,
+  arten: Int,
+  loesen: Int,
+}
+```
+In jedem Property sind die Anzahl der Aufrufe der jeweiligen Seite gespeichert. 
+
 ### Registrierung
 
-Pfad:  ``/register``  
+Pfad:  ``/user/register``  
 Http-Method: `POST`  
 Request data:
 ```
 { 
-  email: String,
   name: String,
   password: String,
 }
@@ -27,44 +52,105 @@ Response data:
 
 ### Anmeldung
 
-Pfad:  ``/login``  
+Pfad:  ``/user/login``  
 Http-Method: `POST`  
 Request data:
 ```
 { 
-  email: String,
+  name: String,
   password: String,
 }
 ```
 
-Response data: 
+Response data:  
 ```
 { 
   userId: String,
+}
+```
+
+### Inhalt als Favorit markieren
+
+Pfad: `/user/favorite`  
+Http-Method: `PUT`  
+Request data:
+```
+{ 
+  userId: String,
+  content: String,
+}
+```
+Response data: keine  
+
+### Inhalt entfavorisieren
+
+Pfad: `/user/favorite`  
+Http-Method: `DELETE`  
+Request data:
+```
+{ 
+  userId: String,
+  content: Content,
+}
+```
+Response data: keine  
+
+### Favoriten abrufen
+Pfad: `/user/:userId/favorite`  
+Http-Method: `GET`  
+
+Response data:
+```
+{ 
+  favorites: List<String>,
+}
+```
+
+### Meist besuchte Seite abrufen
+Pfad: `/user/:userId/most-visited`  
+Http-Method: `GET`  
+
+Response data:
+```
+{ 
+  content: String,
 }
 ```
 
 ## Kommentar-Management
 
+### Der Comment-Typ
+
+```
+{ 
+  commentId: String,
+  userId: String,
+  text: String,
+  creationDate: Date,
+  origin: String,
+}
+```
+
+
 ### Kommentarerstellung
 
-Pfad:  ``/comment``  
+Pfad:  `/comment`  
 Http-Method: `POST`  
 Request data:
 ```
 { 
-  comment: String,
+  text: String,
   origin: String,
   userId: String,
 }
 ```
 
-Response data: no response
+Response data: keine  
 
 
 ### Kommentare abrufen
 
-Pfad:  ``/comment``  
+Pfad:  `/comment`  
 Http-Method: `GET`  
 Request data:
 ```
@@ -76,6 +162,6 @@ Request data:
 Response data:
 ```
 { 
-  comments: comment[],
+  comments: List<Comment>,
 }
 ```
