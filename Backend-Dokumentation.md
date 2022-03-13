@@ -60,3 +60,22 @@ Request data:
 ```
 
 Response data: no response
+
+
+### Kommentare abrufen
+
+Pfad:  ``/comment``  
+Http-Method: `GET`  
+Request data:
+```
+{ 
+  origin: String,
+}
+```
+
+Response data:
+```
+{ 
+  comments: comment[],
+}
+```
