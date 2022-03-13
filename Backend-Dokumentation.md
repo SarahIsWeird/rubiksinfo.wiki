@@ -27,5 +27,21 @@ Response data:
 
 ### Anmeldung
 
+Pfad:  ``/login``  
+Http-Method: `POST`  
+Request data:
+```
+{ 
+  email: String,
+  password: String,
+}
+```
+
+Response data: 
+```
+{ 
+  sessionId: String,
+}
+```
 
 ## Kommentar-Management
