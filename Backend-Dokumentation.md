@@ -6,9 +6,18 @@ Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Ma
 
 ### Registrierung
 
+Pfad: /register
+Request data:
 ```
-Code
+{ 
+  email: String,
+  name: String,
+  password: String,
+}
 ```
+
+Response data: 
+no response 
 
 ### Anmeldung
 
