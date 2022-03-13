@@ -6,7 +6,7 @@ Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Ma
 
 ### Registrierung
 
-Pfad: /register
+Pfad: /register  
 Request data:
 ```
 { 
@@ -17,7 +17,7 @@ Request data:
 ```
 
 Response data: 
-no response 
+
 
 ### Anmeldung
 
