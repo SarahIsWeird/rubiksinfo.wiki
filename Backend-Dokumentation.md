@@ -94,7 +94,7 @@ Request data:
 Response data: keine  
 
 ### Favoriten abrufen
-Pfad: `/user/:userId/favorite`  
+Pfad: `/user/favorite:userId`  
 Http-Method: `GET`  
 
 Response data:
