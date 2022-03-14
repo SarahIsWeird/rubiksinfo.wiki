@@ -11,7 +11,7 @@ Im Nutzermanagement werden alle Anfragen bezüglich Login und Registrierung spez
   userId: String,
   favorites: List<String>,
   name: String,
-  password: String,
+  passwordHash: String,
   visits: Visits,
 }
 ```
@@ -36,7 +36,7 @@ Request data:
 ```
 { 
   name: String,
-  password: String,
+  passwordHash: String,
 }
 ```
 
@@ -56,7 +56,7 @@ Request data:
 ```
 { 
   name: String,
-  password: String,
+  passwordHash: String,
 }
 ```
 
