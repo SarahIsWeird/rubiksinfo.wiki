@@ -88,7 +88,7 @@ Request data:
 ```
 { 
   userId: String,
-  content: Content,
+  content: String,
 }
 ```
 Response data: keine  
