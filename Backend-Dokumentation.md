@@ -105,7 +105,7 @@ Response data:
 ```
 
 ### Meist besuchte Seite abrufen
-Pfad: `/user/:userId/most-visited`  
+Pfad: `/user/most-visited:userId`  
 Http-Method: `GET`  
 
 Response data:
