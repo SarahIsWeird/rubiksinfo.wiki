@@ -171,14 +171,8 @@ Response data: keine
 
 ### Kommentare abrufen
 
-Pfad:  `/comment`  
+Pfad:  `/comment:origin`  
 Http-Method: `GET`  
-Request data:
-```
-{ 
-  origin: String,
-}
-```
 
 Response data:
 ```
