@@ -67,6 +67,17 @@ Response data:
 }
 ```
 
+### Logout
+Pfad:  ``/user/logout``  
+Http-Method: `DELETE`  
+Request data:
+```
+{ 
+  userId: String,
+}
+```
+Response data: keine
+
 ### Inhalt als Favorit markieren
 
 Pfad: `/user/favorite`  
@@ -114,7 +125,7 @@ Request data:
   content: String,
 }
 ```
-
+Response data: keine
 
 ### Meist besuchte Seite abrufen
 Pfad: `/user/most-visited:userId`  
