@@ -48,7 +48,7 @@ Response data:
 ```
 
 
-### Anmeldung
+### Login
 
 Pfad:  ``/user/login``  
 Http-Method: `POST`  
@@ -103,6 +103,18 @@ Response data:
   favorites: List<String>,
 }
 ```
+
+### Seitenbesuch registrieren
+Pfad: `/user/most-visited`
+Http-Method: `PUT`
+Request data:
+```
+{ 
+  userId: String,
+  content: String,
+}
+```
+
 
 ### Meist besuchte Seite abrufen
 Pfad: `/user/most-visited:userId`  
