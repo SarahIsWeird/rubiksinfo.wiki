@@ -116,7 +116,7 @@ Response data:
 ```
 
 ### Seitenbesuch registrieren
-Pfad: `/user/most-visited`
+Pfad: `/user/most-visited`  
 Http-Method: `PUT`
 Request data:
 ```
