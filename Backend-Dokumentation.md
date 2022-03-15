@@ -108,6 +108,7 @@ Response data: keine
 Pfad: `/user/favorite:userId`  
 Http-Method: `GET`  
 
+Request data: keine
 Response data:
 ```
 { 
