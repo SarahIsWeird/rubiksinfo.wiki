@@ -175,6 +175,7 @@ Response data: keine
 Pfad:  `/comment:origin`  
 Http-Method: `GET`  
 
+Request data: keine  
 Response data:
 ```
 { 
