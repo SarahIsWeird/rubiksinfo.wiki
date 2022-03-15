@@ -117,7 +117,7 @@ Response data:
 
 ### Seitenbesuch registrieren
 Pfad: `/user/most-visited`  
-Http-Method: `PUT`
+Http-Method: `PUT`  
 Request data:
 ```
 { 
