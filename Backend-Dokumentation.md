@@ -127,7 +127,7 @@ Http-Method: `PUT`
 Request data:
 ```
 { 
-  sessionId: String,
+  userId: String,
   content: String,
 }
 ```
