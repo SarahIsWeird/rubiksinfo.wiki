@@ -43,7 +43,7 @@ Request data:
 Response data: 
 ```
 { 
-  userId: String,
+  sessionId: String,
 }
 ```
 
@@ -65,7 +65,7 @@ Request data:
 Response data:  
 ```
 { 
-  userId: String,
+  sessionId: String,
 }
 ```
 Possible Errors: `404 Not found`: Es kann für die angegebenen Daten kein Nutzer gefunden werden.  
@@ -76,7 +76,7 @@ Http-Method: `DELETE`
 Request data:
 ```
 { 
-  userId: String,
+  sessionId: String,
 }
 ```
 Response data: keine
@@ -88,7 +88,7 @@ Http-Method: `PUT`
 Request data:
 ```
 { 
-  userId: String,
+  sessionId: String,
   content: String,
 }
 ```
@@ -101,7 +101,7 @@ Http-Method: `DELETE`
 Request data:
 ```
 { 
-  userId: String,
+  sessionId: String,
   content: String,
 }
 ```
@@ -127,7 +127,7 @@ Http-Method: `PUT`
 Request data:
 ```
 { 
-  userId: String,
+  sessionId: String,
   content: String,
 }
 ```
@@ -171,6 +171,7 @@ Request data:
   text: String,
   origin: String,
   userId: String,
+  sessionId: String,
 }
 ```
 
