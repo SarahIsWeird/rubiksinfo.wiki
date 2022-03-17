@@ -103,7 +103,7 @@ Response data: keine
 Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer oder kein Favorit** gefunden werden.  
 
 ### Favoriten abrufen
-Pfad: `/user/favorite:userId`  
+Pfad: `/user/favorite:sessionId`  
 Http-Method: `GET`  
 
 Request data: keine  
@@ -128,7 +128,7 @@ Response data: keine
 Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer** gefunden werden.  
 
 ### Meist besuchte Seite abrufen
-Pfad: `/user/most-visited:userId`  
+Pfad: `/user/most-visited:sessionId`  
 Http-Method: `GET`  
 
 Response data:
