@@ -123,7 +123,7 @@ Possible Errors: `404 Not found`: Es kann für die angegebenen Daten kein Nutzer
 
 ### Seitenbesuch registrieren
 Pfad: `/user/most-visited`  
-Http-Method: `PUT`  
+Http-Method: `POST`  
 Request data:
 ```
 { 
