@@ -2,7 +2,7 @@ Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Ma
 
 Im Nutzermanagement werden alle Anfragen bezüglich Login und Registrierung spezifiziert. Das Kommentar-Management behandelt alle Anfragen bezüglich der Kommentare.
 
-## Auth -und Nutzer-Management
+## Auth-Management
 
 ### Der User-Typ
 
@@ -75,6 +75,8 @@ Pfad:  ``/auth/logout``
 Http-Method: `DELETE`  
 Request data: keine  
 Response data: keine  
+
+## Nutzer-Management
 
 ### Inhalt als Favorit markieren
 
