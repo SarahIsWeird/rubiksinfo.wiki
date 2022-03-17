@@ -73,7 +73,7 @@ Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutz
 ### Logout
 Pfad:  ``/user/logout``  
 Http-Method: `DELETE`  
-Request data:keine  
+Request data: keine  
 Response data: keine  
 
 ### Inhalt als Favorit markieren
