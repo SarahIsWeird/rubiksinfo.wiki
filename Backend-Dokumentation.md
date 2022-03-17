@@ -73,13 +73,8 @@ Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutz
 ### Logout
 Pfad:  ``/user/logout``  
 Http-Method: `DELETE`  
-Request data:
-```
-{ 
-  sessionId: String,
-}
-```
-Response data: keine
+Request data:keine  
+Response data: keine  
 
 ### Inhalt als Favorit markieren
 
@@ -88,7 +83,6 @@ Http-Method: `PUT`
 Request data:
 ```
 { 
-  sessionId: String,
   content: String,
 }
 ```
@@ -102,7 +96,6 @@ Http-Method: `DELETE`
 Request data:
 ```
 { 
-  sessionId: String,
   content: String,
 }
 ```
@@ -128,7 +121,6 @@ Http-Method: `POST`
 Request data:
 ```
 { 
-  userId: String,
   content: String,
 }
 ```
@@ -171,8 +163,6 @@ Request data:
 { 
   text: String,
   origin: String,
-  userId: String,
-  sessionId: String,
 }
 ```
 
