@@ -47,7 +47,7 @@ Response data:
 }
 ```
 
-Possible Errors: `409 Conflict`: Es existiert bereits ein Nutzer mit dem angegebenen Nutzernamen.  
+Possible Errors: `409 Conflict`: Es existiert **bereits ein Nutzer** mit dem angegebenen Nutzernamen.  
 
 
 ### Login
@@ -68,7 +68,7 @@ Response data:
   sessionId: String,
 }
 ```
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten kein Nutzer gefunden werden.  
+Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer** gefunden werden.  
 
 ### Logout
 Pfad:  ``/user/logout``  
@@ -93,6 +93,7 @@ Request data:
 }
 ```
 Response data: keine  
+Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer** gefunden werden.  
 
 ### Inhalt entfavorisieren
 
@@ -106,7 +107,7 @@ Request data:
 }
 ```
 Response data: keine  
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten kein Nutzer gefunden werden.  
+Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer oder kein Favorit** gefunden werden.  
 
 ### Favoriten abrufen
 Pfad: `/user/favorite:userId`  
@@ -132,7 +133,7 @@ Request data:
 }
 ```
 Response data: keine  
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten kein Nutzer gefunden werden.  
+Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer** gefunden werden.  
 
 ### Meist besuchte Seite abrufen
 Pfad: `/user/most-visited:userId`  
@@ -144,7 +145,7 @@ Response data:
   content: String,
 }
 ```
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten kein Nutzer gefunden werden.  
+Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer oder keine meistbesuchte Seite** gefunden werden.  
 
 ## Kommentar-Management
 
@@ -190,3 +191,4 @@ Response data:
   comments: List<Comment>,
 }
 ```
+Possible Errors: `404 Not found`: Es können für die angegebene Seite **keine Kommentare** gefunden werden.  
