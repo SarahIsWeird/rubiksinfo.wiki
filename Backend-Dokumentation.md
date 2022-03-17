@@ -89,7 +89,7 @@ Request data:
 }
 ```
 Response data: keine  
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer** gefunden werden.  
+Possible Errors: `401 Unauthorized`: Es kann **kein angemeldeter Nutzer** gefunden werden.  
 
 ### Inhalt entfavorisieren
 
@@ -102,7 +102,7 @@ Request data:
 }
 ```
 Response data: keine  
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer oder kein Favorit** gefunden werden.  
+Possible Errors: `401 Unauthorized`: Es kann **kein angemeldeter Nutzer** gefunden werden.  
 
 ### Favoriten abrufen
 Pfad: `/user/favorite`  
@@ -115,7 +115,7 @@ Response data:
   favorites: List<String>,
 }
 ```
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten kein Nutzer gefunden werden.  
+Possible Errors: `401 Unauthorized`: Es kann **kein angemeldeter Nutzer** gefunden werden.  
 
 ### Seitenbesuch registrieren
 Pfad: `/user/most-visited`  
@@ -127,7 +127,7 @@ Request data:
 }
 ```
 Response data: keine  
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer** gefunden werden.  
+Possible Errors: `401 Unauthorized`: Es kann **kein angemeldeter Nutzer** gefunden werden.  
 
 ### Meist besuchte Seite abrufen
 Pfad: `/user/most-visited`  
@@ -139,7 +139,8 @@ Response data:
   content: String,
 }
 ```
-Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer oder keine meistbesuchte Seite** gefunden werden.  
+Possible Errors: `401 Unauthorized`: Es kann **kein angemeldeter Nutzer** gefunden werden.  
+Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **keine meistbesuchte Seite** gefunden werden.  
 
 ## Kommentar-Management
 
