@@ -2,7 +2,7 @@ Die Backend-Dokumentation ist in die Bereiche Nutzer-Management und Kommentar-Ma
 
 Im Nutzermanagement werden alle Anfragen bezüglich Login und Registrierung spezifiziert. Das Kommentar-Management behandelt alle Anfragen bezüglich der Kommentare.
 
-## Nutzer-Management
+## Auth -und Nutzer-Management
 
 ### Der User-Typ
 
@@ -30,7 +30,7 @@ In jedem Property sind die Anzahl der Aufrufe der jeweiligen Seite gespeichert.
 
 ### Registrierung
 
-Pfad:  ``/user/register``  
+Pfad:  ``/auth/register``  
 Http-Method: `POST`  
 Request data:
 ```
@@ -52,7 +52,7 @@ Possible Errors: `409 Conflict`: Es existiert **bereits ein Nutzer** mit dem ang
 
 ### Login
 
-Pfad:  ``/user/login``  
+Pfad:  ``/auth/login``  
 Http-Method: `POST`  
 Request data:
 ```
@@ -71,7 +71,7 @@ Response data:
 Possible Errors: `404 Not found`: Es kann für die angegebenen Daten **kein Nutzer** gefunden werden.  
 
 ### Logout
-Pfad:  ``/user/logout``  
+Pfad:  ``/auth/logout``  
 Http-Method: `DELETE`  
 Request data: keine  
 Response data: keine  
